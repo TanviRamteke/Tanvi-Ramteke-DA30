@@ -1,3 +1,7 @@
 User Data
 
-git status
+git status: give info about current git status 
+
+git add filename: add single file to local memory 
+
+git add: add all files to git local memory
